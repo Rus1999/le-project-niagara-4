@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="12-Dec-2026" createdOn="PTC-RUS2">
+<class module="leWidget" runtimeProfile="wb" qualifiedName="com.le.leWidget.ui.BColorCode" name="BColorCode" packageName="com.le.leWidget.ui" public="true">
+<description/>
+<extends>
+<type class="javax.baja.ui.BWidget"/>
+</extends>
+<property name="red" flags="">
+<type class="int"/>
+<description>
+Slot for the &lt;code&gt;red&lt;/code&gt; property.
+</description>
+<tag name="@see">#getRed</tag>
+<tag name="@see">#setRed</tag>
+</property>
+
+<property name="green" flags="">
+<type class="int"/>
+<description>
+Slot for the &lt;code&gt;green&lt;/code&gt; property.
+</description>
+<tag name="@see">#getGreen</tag>
+<tag name="@see">#setGreen</tag>
+</property>
+
+<property name="blue" flags="">
+<type class="int"/>
+<description>
+Slot for the &lt;code&gt;blue&lt;/code&gt; property.
+</description>
+<tag name="@see">#getBlue</tag>
+<tag name="@see">#setBlue</tag>
+</property>
+
+<!-- com.le.leWidget.ui.BColorCode() -->
+<constructor name="BColorCode" public="true">
+<description/>
+</constructor>
+
+<!-- com.le.leWidget.ui.BColorCode.getRed() -->
+<method name="getRed"  public="true">
+<description>
+Get the &lt;code&gt;red&lt;/code&gt; property.
+</description>
+<tag name="@see">#red</tag>
+<return>
+<type class="int"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.setRed(int) -->
+<method name="setRed"  public="true">
+<description>
+Set the &lt;code&gt;red&lt;/code&gt; property.
+</description>
+<tag name="@see">#red</tag>
+<parameter name="v">
+<type class="int"/>
+</parameter>
+<return>
+<type class="void"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.getGreen() -->
+<method name="getGreen"  public="true">
+<description>
+Get the &lt;code&gt;green&lt;/code&gt; property.
+</description>
+<tag name="@see">#green</tag>
+<return>
+<type class="int"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.setGreen(int) -->
+<method name="setGreen"  public="true">
+<description>
+Set the &lt;code&gt;green&lt;/code&gt; property.
+</description>
+<tag name="@see">#green</tag>
+<parameter name="v">
+<type class="int"/>
+</parameter>
+<return>
+<type class="void"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.getBlue() -->
+<method name="getBlue"  public="true">
+<description>
+Get the &lt;code&gt;blue&lt;/code&gt; property.
+</description>
+<tag name="@see">#blue</tag>
+<return>
+<type class="int"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.setBlue(int) -->
+<method name="setBlue"  public="true">
+<description>
+Set the &lt;code&gt;blue&lt;/code&gt; property.
+</description>
+<tag name="@see">#blue</tag>
+<parameter name="v">
+<type class="int"/>
+</parameter>
+<return>
+<type class="void"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.getType() -->
+<method name="getType"  public="true">
+<annotation><type class="java.lang.Override"/>
+</annotation>
+<description/>
+<return>
+<type class="javax.baja.sys.Type"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.getIcon() -->
+<method name="getIcon"  public="true">
+<annotation><type class="java.lang.Override"/>
+</annotation>
+<description/>
+<return>
+<type class="javax.baja.sys.BIcon"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.paint(javax.baja.gx.Graphics) -->
+<method name="paint"  public="true">
+<annotation><type class="java.lang.Override"/>
+</annotation>
+<description/>
+<parameter name="g">
+<type class="javax.baja.gx.Graphics"/>
+</parameter>
+<return>
+<type class="void"/>
+</return>
+</method>
+
+<!-- com.le.leWidget.ui.BColorCode.red -->
+<field name="red"  public="true" static="true" final="true">
+<type class="javax.baja.sys.Property"/>
+<description>
+Slot for the &lt;code&gt;red&lt;/code&gt; property.
+</description>
+<tag name="@see">#getRed</tag>
+<tag name="@see">#setRed</tag>
+</field>
+
+<!-- com.le.leWidget.ui.BColorCode.green -->
+<field name="green"  public="true" static="true" final="true">
+<type class="javax.baja.sys.Property"/>
+<description>
+Slot for the &lt;code&gt;green&lt;/code&gt; property.
+</description>
+<tag name="@see">#getGreen</tag>
+<tag name="@see">#setGreen</tag>
+</field>
+
+<!-- com.le.leWidget.ui.BColorCode.blue -->
+<field name="blue"  public="true" static="true" final="true">
+<type class="javax.baja.sys.Property"/>
+<description>
+Slot for the &lt;code&gt;blue&lt;/code&gt; property.
+</description>
+<tag name="@see">#getBlue</tag>
+<tag name="@see">#setBlue</tag>
+</field>
+
+<!-- com.le.leWidget.ui.BColorCode.TYPE -->
+<field name="TYPE"  public="true" static="true" final="true">
+<type class="javax.baja.sys.Type"/>
+<description/>
+</field>
+
+</class>
+</bajadoc>

@@ -1,0 +1,4 @@
+<types>
+  <!--com.le.leWidget.ui-->
+  <type class="com.le.leWidget.ui.BColorCode" name="ColorCode"/>
+</types>

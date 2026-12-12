@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module name="leWidget-wbTest" bajaVersion="0" vendor="le" vendorVersion="1.0" description="Tests for module leWidget-wb" preferredSymbol="lwg" nre="true" autoload="true" installable="true" buildMillis="%%BUILD_MILLIS%%" buildHost="PTC-RUS2" moduleName="leWidgetTest" runtimeProfile="wb">
+ <dependencies>
+  <dependency name="baja" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="bajaui-wb" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="gx-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="test-wb" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="leWidget-wb" vendor="le" vendorVersion="1.0"/>
+ </dependencies>
+ <dirs/>
+ <installation/>
+</module>

@@ -43,3 +43,17 @@ subprojects {
     mavenCentral()
   }
 }
+
+
+signingServices {
+  // Disable the use of the default profile; this will cause build failures instead
+  // of silently falling back to the default
+  signingProfileFactory {
+    allowDefaultProfile.set(false)
+  }
+}
+
+niagaraSigning {
+  aliases.set(listOf("LeCert"))
+  signingProfileFile.set(project.layout.projectDirectory.file("security/le_signing_profile.xml"))
+}

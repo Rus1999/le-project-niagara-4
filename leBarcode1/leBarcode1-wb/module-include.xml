@@ -1,0 +1,4 @@
+<types>
+  <!--com.le.leBarcode1.ui-->
+  <type class="com.le.leBarcode1.ui.BBarcodeGenerator" name="BarcodeGenerator"/>
+</types>

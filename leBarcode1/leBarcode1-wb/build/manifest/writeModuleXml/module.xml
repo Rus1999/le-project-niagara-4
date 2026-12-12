@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module name="leBarcode1-wb" bajaVersion="0" vendor="le" vendorVersion="1.0" description="" preferredSymbol="lebc1" nre="true" autoload="true" installable="true" buildMillis="%%BUILD_MILLIS%%" buildHost="PTC-RUS2" moduleName="leBarcode1" runtimeProfile="wb">
+ <dependencies>
+  <dependency name="baja" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="bajaui-wb" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="gx-rt" vendor="Tridium" vendorVersion="4.15"/>
+ </dependencies>
+ <dirs/>
+ <installation/>
+ <types>
+  <type class="com.le.leBarcode1.ui.BBarcodeGenerator" name="BarcodeGenerator"/>
+ </types>
+ <permissions>
+  <niagara-permission-groups type="all"/>
+  <niagara-permission-groups type="workbench"/>
+  <niagara-permission-groups type="station"/>
+ </permissions>
+</module>

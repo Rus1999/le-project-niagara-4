@@ -1,0 +1,5 @@
+#
+# Lexicon for the leWidget module.
+#
+
+barcodeGenerator.paint.error=Paint Failed
