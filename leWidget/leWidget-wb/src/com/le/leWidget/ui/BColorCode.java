@@ -2,6 +2,7 @@ package com.le.leWidget.ui;
 
 import javax.baja.gx.BBrush;
 import javax.baja.gx.BColor;
+import javax.baja.gx.BRectGeom;
 import javax.baja.gx.Graphics;
 import javax.baja.nre.annotations.Facet;
 import javax.baja.nre.annotations.NiagaraProperty;
@@ -136,10 +137,9 @@ public class BColorCode
         public void paint(Graphics g)
         {
                 try {
-                        // FIXME: Widget works but not render
-                        g.setBrush(BBrush.makeSolid(BColor.make(getRed(), getGreen(), getBlue(), 1)));
+                        g.setBrush(BBrush.makeSolid(BColor.make(getRed(), getGreen(), getBlue(), 255)));
                         g.fillRect(0,0,100,100);
-
+//                        g.fill(BRectGeom.make(0,0,100,100));
                 } catch (Exception e) {
                         log.severe(MessageFormat.format(
                                 lex.getText("barcodeGenerator.paint.error"),
@@ -148,8 +148,7 @@ public class BColorCode
                 }
         }
 
-
         private static final Lexicon lex = Lexicon.make("leBarcode1");
         private static final Logger log = Logger.getLogger("leBarcode1");
-        private static final BIcon icon = BIcon.std("animate.png");
+        private static final BIcon icon = BIcon.std("shapes/squareGray.png");
 }

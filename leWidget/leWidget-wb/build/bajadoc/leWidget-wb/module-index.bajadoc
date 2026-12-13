@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="12-Dec-2026" createdOn="PTC-RUS2">
+<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="13-Dec-2026" createdOn="PTC-RUS2">
 <module name="leWidget" runtimeProfile="wb" bajaVersion="0" vendor="le" vendorVersion="1.0">
 <description></description>
 <package name="com.le.leWidget.ui"/>

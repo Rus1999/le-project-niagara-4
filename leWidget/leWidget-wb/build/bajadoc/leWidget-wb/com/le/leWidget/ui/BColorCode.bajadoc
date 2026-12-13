@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="12-Dec-2026" createdOn="PTC-RUS2">
+<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="13-Dec-2026" createdOn="PTC-RUS2">
 <class module="leWidget" runtimeProfile="wb" qualifiedName="com.le.leWidget.ui.BColorCode" name="BColorCode" packageName="com.le.leWidget.ui" public="true">
 <description/>
 <extends>
