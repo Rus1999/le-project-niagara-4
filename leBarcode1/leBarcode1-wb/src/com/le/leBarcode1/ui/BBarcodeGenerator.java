@@ -21,25 +21,32 @@ import java.text.DecimalFormat;
 import java.text.MessageFormat;
 import java.util.logging.Logger;
 
+/**
+ * A Niagara UI widget that renders a Code 39 barcode based on the numeric
+ * {@link #value} property.
+ *
+ * <p>The {@code value} is formatted using the {@code 000.000} decimal pattern
+ * and encoded into a 150 DPI binary JPEG image via Barcode4J during
+ * {@link #paint(Graphics)}.</p>
+ *
+ * <p>Use directly inside PX graphic file</p>
+ *
+ * @author PunyaRus
+ */
+
 @NiagaraType
 @NiagaraProperty(
         name = "value",
         type = "double",
         defaultValue = "0"
 )
-@NiagaraProperty(
-        name = "text",
-        type = "String",
-        defaultValue = ""
-)
-
 public class BBarcodeGenerator
     extends BWidget
 {
 //region /*+ ------------ BEGIN BAJA AUTO GENERATED CODE ------------ +*/
 //@formatter:off
-/*@ $com.le.leBarcode1.ui.BBarcodeGenerator(3796587420)1.0$ @*/
-/* Generated Sat Dec 12 15:57:45 ICT 2026 by Slot-o-Matic (c) Tridium, Inc. 2012-2026 */
+/*@ $com.le.leBarcode1.ui.BBarcodeGenerator(834168894)1.0$ @*/
+/* Generated Mon Dec 14 15:46:16 ICT 2026 by Slot-o-Matic (c) Tridium, Inc. 2012-2026 */
 
   //region Property "value"
 
@@ -64,29 +71,6 @@ public class BBarcodeGenerator
 
   //endregion Property "value"
 
-  //region Property "text"
-
-  /**
-   * Slot for the {@code text} property.
-   * @see #getText
-   * @see #setText
-   */
-  public static final Property text = newProperty(0, "", null);
-
-  /**
-   * Get the {@code text} property.
-   * @see #text
-   */
-  public String getText() { return getString(text); }
-
-  /**
-   * Set the {@code text} property.
-   * @see #text
-   */
-  public void setText(String v) { setString(text, v, null); }
-
-  //endregion Property "text"
-
   //region Type
 
   @Override
@@ -97,50 +81,60 @@ public class BBarcodeGenerator
 
 //@formatter:on
 //endregion /*+ ------------ END BAJA AUTO GENERATED CODE -------------- +*/
-@Override
-public void paint (Graphics g) {
-    try {
-        Code39Bean bean = new Code39Bean();
 
-        // config barcode generator
-        final int dpi = 150;
-        bean.setModuleWidth(UnitConv.in2mm(1.0f / dpi)); // narrow bar to 1 px
-        bean.setWideFactor(3);
-        bean.doQuietZone(false);
+    /**
+     * Renders the Code 39 barcode onto the widget canvas.
+     *
+     * <p>Formats the current {@link #getValue() value} property as {@code 000.000},
+     * generates an in-memory 150 DPI barcode bitmap, and draws it onto the
+     * provided graphics context. Logs a severe error if barcode generation fails.</p>
+     *
+     * @param g the Baja {@link Graphics} context used to paint the widget
+     */
+    @Override
+    public void paint (Graphics g) {
+        try {
+            Code39Bean bean = new Code39Bean();
 
-        String barcodeText = df3.format(this.getValue());
+            // config barcode generator
+            final int dpi = 150;
+            bean.setModuleWidth(UnitConv.in2mm(1.0f / dpi)); // narrow bar to 1 px
+            bean.setWideFactor(3);
+            bean.doQuietZone(false);
 
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream(8*1024);
-        BitmapCanvasProvider bitmapCanvasProvider = new BitmapCanvasProvider(
-                byteArrayOutputStream,
-                "image/jpeg",
-                dpi,
-                BufferedImage.TYPE_BYTE_BINARY,
-                false,
-                0
-        );
+            String barcodeText = df3.format(this.getValue());
 
-        bean.generateBarcode(bitmapCanvasProvider, barcodeText);
+            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream(8*1024);
+            BitmapCanvasProvider bitmapCanvasProvider = new BitmapCanvasProvider(
+                    byteArrayOutputStream,
+                    "image/jpeg",
+                    dpi,
+                    BufferedImage.TYPE_BYTE_BINARY,
+                    false,
+                    0
+            );
 
-        bitmapCanvasProvider.finish();
+            bean.generateBarcode(bitmapCanvasProvider, barcodeText);
 
-        BarcodeDimension barcodeDimension = bean.calcDimensions(barcodeText);
-        double barcodeWidth = barcodeDimension.getWidth();
-        double barcodeHeight = barcodeDimension.getHeight();
+            bitmapCanvasProvider.finish();
 
-        g.drawImage(
-                BImage.make(byteArrayOutputStream.toByteArray()),
-                barcodeWidth,
-                barcodeHeight
-        );
+            BarcodeDimension barcodeDimension = bean.calcDimensions(barcodeText);
+            double barcodeWidth = barcodeDimension.getWidth();
+            double barcodeHeight = barcodeDimension.getHeight();
 
-    } catch (Exception e) {
-        log.severe(MessageFormat.format(
-                lex.getText("barcodeGenerator.paint.error"),
-                new Object[] { e }
-        ));
+            g.drawImage(
+                    BImage.make(byteArrayOutputStream.toByteArray()),
+                    barcodeWidth,
+                    barcodeHeight
+            );
+
+        } catch (Exception e) {
+            log.severe(MessageFormat.format(
+                    lex.getText("barcodeGenerator.paint.error"),
+                    new Object[] { e }
+            ));
+        }
     }
-}
 
     private static final Lexicon lex = Lexicon.make("leBarcode1");
     private static final Logger log  = Logger.getLogger("leBarcode1");
